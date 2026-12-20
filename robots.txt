@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://hobaru.ch/sitemap.xml
